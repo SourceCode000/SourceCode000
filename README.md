@@ -25,4 +25,3 @@ I'm a Backend Engineer who builds and maintains generative AI systems in product
 ## Reach Me
 
 📧 manassebastian007@gmail.com  
-💼 [LinkedIn]([https://linkedin.com/in/YOUR_USERNAME)](https://www.linkedin.com/in/manassebastian/)
